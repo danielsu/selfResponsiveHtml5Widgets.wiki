@@ -1,7 +1,7 @@
 # Self Responsive HTML5 Widgets
 
 This project aims to combine a _Content First-approach_ with _responsive design_ of a _web application_ to improve usability and readability.
-Therefore is directive adds or removes classes **depending on the available dimensions of the widget itself**.
+Therefore is **angular directive** adds or removes classes **depending on the available dimensions of the widget itself**.
 This allows responsive design on elementary level.
 No more coupling of widget designs and page break points.
 
@@ -15,6 +15,11 @@ On medium displays we want to minimize the width and restructure the information
 On small displays all information of one row should be shown stacked in a single column.
 This might work with media queries, based on the page width.
 ~~The example pages shows a vertical slider, so the user can adjust the width of the content box.~~
+
+##Dependencies
+* underscore.js for debounce()
+* jQuery for container size calculations
+* AngularJS 1.x
 
 ##Usage
 * Import the 'selfResponsiveWidgetsDirectives.js' file.
